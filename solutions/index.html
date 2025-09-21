@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>All Assignment Solutions</title>
+  <link rel="stylesheet" href="template1.css">
+  <link rel="stylesheet" href="template2.css">
+  <style>
+    body { background: #f6f8fb; }
+    .solution-section { margin: 40px auto; max-width: 1200px; background: #fff; border-radius: 16px; box-shadow: 0 4px 12px rgba(0,0,0,0.08); padding: 32px 24px 24px 24px; }
+    .solution-title { font-size: 2rem; font-weight: bold; margin-bottom: 18px; color: #1a3a5d; border-bottom: 2px solid #eee; padding-bottom: 8px; }
+    .solution-label { font-size: 1.2rem; color: #1BAD83; margin-bottom: 10px; font-weight: bold; }
+    .divider { border-top: 2px dashed #e0e0e0; margin: 40px 0 30px 0; }
+  </style>
+</head>
+<body>
+  <div class="solution-section">
+    <div class="solution-title">Assignment Solutions</div>
+    <div class="solution-label">Trigonometry Problem 1</div>
+    <!-- Trigonometry Problem 1 Content -->
+    <!-- ...existing code from template1_problem1.html body... -->
+    <div id="trig1">
+      <!-- Will be replaced below -->
+    </div>
+    <div class="divider"></div>
+    <div class="solution-label">Trigonometry Problem 2</div>
+    <!-- Trigonometry Problem 2 Content -->
+    <div id="trig2">
+      <!-- Will be replaced below -->
+    </div>
+    <div class="divider"></div>
+    <div class="solution-label">Compound Interest Problem 1</div>
+    <!-- Compound Interest Problem 1 Content -->
+    <div id="ci1">
+      <!-- Will be replaced below -->
+    </div>
+    <div class="divider"></div>
+    <div class="solution-label">Compound Interest Problem 2</div>
+    <!-- Compound Interest Problem 2 Content -->
+    <div id="ci2">
+      <!-- Will be replaced below -->
+    </div>
+  </div>
+  <script>
+    // Insert the HTML from each solution file into the respective divs
+    async function loadSolution(id, file) {
+      const res = await fetch(file);
+      const text = await res.text();
+      // Extract only the <body> content
+      const bodyMatch = text.match(/<body[^>]*>([\s\S]*)<\/body>/i);
+      document.getElementById(id).innerHTML = bodyMatch ? bodyMatch[1] : text;
+    }
+    loadSolution('trig1', 'template1_problem1.html');
+    loadSolution('trig2', 'template1_problem2.html');
+    loadSolution('ci1', 'template2_problem1.html');
+    loadSolution('ci2', 'template2_problem2.html');
+  </script>
+</body>
+</html>

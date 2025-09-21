@@ -1,0 +1,25 @@
+* { box-sizing: border-box; font-family: Calibri, sans-serif; }
+body { background: #f6f8fb; padding: 20px; color: #333; font-size: 27px; font-weight: bold; }
+.container { display: flex; justify-content: center; margin: auto; background: white; padding: 20px; border-radius: 16px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); gap: 80px; }
+.triangle-diagram { position: relative; width: 240px; height: 140px; margin: 40px auto; }
+.side.ab { position: absolute; left: 0; bottom: 0; width: 4px; height: 140px; background: black; }
+.side.bc { position: absolute; left: 0; bottom: 0; width: 240px; height: 4px; background: black; }
+.side-ac-line { position: absolute; left: 0; bottom: 0; }
+.label { position: absolute; font-weight: bold; background: white; padding: 2px 6px; border-radius: 6px; box-shadow: 3px 3px 4px rgba(181, 181, 181, 1.5); color: black; }
+.point-a { top: -20px; left: -15px; background-color: #ED8392; }
+.point-b { bottom: -25px; left: -15px; background-color: #7BC3EC; }
+.point-c { bottom: -25px; right: -15px; background-color: #B7F3F0; }
+.dimension { position: absolute; background: white; padding: 2px 6px; border-radius: 10px; box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1); box-shadow: 3px 3px 4px rgba(181, 181, 181, 1.5); }
+.ab-label { left: -40px; top: 45px; background: linear-gradient(to top, #F5FAFF, #3399FF); }
+.bc-label { bottom: -35px; left: 90px; background: linear-gradient(to top, #F9FAD6, #F3DDFF); }
+.ac-label { top: 40px; right: 90px; background: linear-gradient(to top, #F3DDFF, #FEB78A); }
+.formula-table { background: #222; color: white; border-radius: 10px; padding: 10px 20px; display: inline-block; display: flex; flex-direction: column; }
+.explanation-box-1 { border-radius: 12px; padding: 16px; margin-bottom: 20px; box-shadow: 0 2px 6px rgba(0,0,0,0.05); display: flex; flex-direction: column; width: fit-content; gap: 20px; align-items: anchor-center; }
+.math-box { border-radius: 12px; padding: 10px 20px; margin: 10px 0; font-weight: bold; display: inline-block; text-align: center; }
+.fraction { display: flex; flex-direction: column; align-items: center; }
+.line-by { width: 40px; height: 3px; background: gray; }
+.linel-by { width: 140px; height: 3px; background: white; }
+.fraction-container { display: flex; align-items: center; justify-content: left; gap: 6px; }
+.answer-box { font-size: 30px; background-color: #1BAD83; color: white; padding: 6px 20px; border-radius: 10px; font-weight: bold; margin-left: 10px; box-shadow: 3px 3px 4px rgba(181, 181, 181, 1.5); }
+.formulaBoxUltimate{ width: 298px; display: flex; flex-direction: column; gap: 2px; margin-top: 10px; }
+.arrow-img{ width: 50px; }
